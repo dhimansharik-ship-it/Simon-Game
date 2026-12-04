@@ -3,16 +3,6 @@
 A modern take on the classic Simon Memory Game, built using **HTML, CSS and JavaScript**.
 
 Test your memory, follow the colour sequences, and see how far you can go without making a mistake!
-
-## ✨ Live Demo
-
-🔗 **Play the Game:** [Add your deployed website link here]
-
-## 📸 Preview
-
-<!-- Add your project screenshot here -->
-![Simon Game Preview](screenshots/simon-game.png)
-
 ## 🌟 Features
 
 - **Classic Simon Gameplay** – Memorise and repeat increasingly longer colour sequences.
@@ -41,40 +31,6 @@ The interface combines the classic Simon Game colour palette with an organic fou
 
 The design focuses on simplicity, visual clarity and a nostalgic gaming experience.
 
-## 🚀 Getting Started
-
-### 1. Clone the repository
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-### 2. Navigate to the project folder
-
-```bash
-cd Simon-Game
-```
-
-### 3. Open the project
-
-Open `index.html` using VS Code and launch it with the Live Server extension.
-
-## 📁 Project Structure
-
-```text
-Simon-Game/
-│
-├── index.html
-├── styles.css
-├── script.js
-│
-└── sounds/
-    ├── green.mp3
-    ├── red.mp3
-    ├── yellow.mp3
-    ├── blue.mp3
-    └── wrong.mp3
-```
 
 ## 🎮 How to Play
 
@@ -114,6 +70,3 @@ Computer Science Engineering Student | Frontend Development Enthusiast
 
 - LinkedIn: [Sharik Dhiman](https://www.linkedin.com/in/sharik-dhiman/)
 
----
-
-⭐ If you enjoyed this project, consider giving the repository a star!
