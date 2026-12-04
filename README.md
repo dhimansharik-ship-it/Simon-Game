@@ -111,7 +111,7 @@ Building this project helped me practise:
 
 Computer Science Engineering Student | Frontend Development Enthusiast
 
-- GitHub: [Your GitHub Profile](YOUR_GITHUB_PROFILE_URL)
+
 - LinkedIn: [Sharik Dhiman](https://www.linkedin.com/in/sharik-dhiman/)
 
 ---
