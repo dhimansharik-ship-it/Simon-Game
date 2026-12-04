@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#011F3F">
+
+    <title>Simon Game | Sharik</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <header class="game-header">
+            <div class="brand">SIMON<span>.</span></div>
+            <div class="game-label">THE MEMORY GAME</div>
+        </header>
+
+        <section class="game-content">
+
+            <h1 id="level-title">Press A Key to Start</h1>
+
+            <div class="score-container">
+
+                <div class="score-item">
+                    <span>SCORE</span>
+                    <h2 id="score">0</h2>
+                </div>
+
+                <div class="score-divider"></div>
+
+                <div class="score-item">
+                    <span>PERSONAL BEST</span>
+                    <h2 id="high-score">0</h2>
+                </div>
+
+            </div>
+
+            <div class="game-board">
+
+                <div class="row">
+                    <button type="button" class="btn green" id="green" aria-label="Green petal"></button>
+                    <button type="button" class="btn red" id="red" aria-label="Red petal"></button>
+                </div>
+
+                <div class="row">
+                    <button type="button" class="btn yellow" id="yellow" aria-label="Yellow petal"></button>
+                    <button type="button" class="btn blue" id="blue" aria-label="Blue petal"></button>
+                </div>
+
+            </div>
+
+            <p class="game-instruction" id="game-instruction">
+                Watch the pattern. Repeat the sequence.
+            </p>
+
+            <div class="game-controls">
+                <button type="button" id="sound-toggle" class="sound-toggle" aria-pressed="true">
+                    ♫ SOUND ON
+                </button>
+
+                <span class="keyboard-hint">KEYS: 1 · 2 · 3 · 4</span>
+            </div>
+
+        </section>
+
+        <footer class="game-footer">
+            Made by Sharik
+        </footer>
+
+        <div id="game-over-screen" hidden>
+
+            <div class="game-over-card">
+
+                <div class="game-over-flower">✿</div>
+
+                <p class="game-over-label">END OF THE ROUND</p>
+
+                <h2>Game Over!</h2>
+
+                <p class="final-label">YOUR FINAL SCORE</p>
+
+                <div id="final-score">0</div>
+
+                <p id="best-score-message"></p>
+
+                <button type="button" id="restart-button">
+                    ↻ &nbsp; PLAY AGAIN
+                </button>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
